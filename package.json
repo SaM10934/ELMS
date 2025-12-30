@@ -1,0 +1,23 @@
+{
+    "name": "elms3",
+    "version": "2.0.0",
+    "description": "Employee Leave Management System - Production Hardened",
+    "main": "src/app.js",
+    "scripts": {
+        "start": "node src/app.js",
+        "dev": "node src/app.js",
+        "migrate": "psql $DATABASE_URL -f database/migration_001_hardening.sql"
+    },
+    "dependencies": {
+        "bcrypt": "^5.1.1",
+        "connect-pg-simple": "^10.0.0",
+        "dotenv": "^16.3.1",
+        "express": "^4.18.2",
+        "express-rate-limit": "^8.2.1",
+        "express-session": "^1.17.3",
+        "passport": "^0.7.0",
+        "passport-google-oauth20": "^2.0.0",
+        "pg": "^8.11.3",
+        "zod": "^4.3.2"
+    }
+}
